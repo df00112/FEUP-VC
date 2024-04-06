@@ -1,34 +1,577 @@
 {
     "results": [
         {
-            "file_name": 0,
-            "num_colors": 0,
+            "file_name": "IMG_20201127_002506.jpg",
+            "num_colors": 5416,
+            "num_detections": 6,
+            "detected_objects": [
+                {
+                    "xmin": 2112,
+                    "ymin": 1530,
+                    "xmax": 2242,
+                    "ymax": 1619
+                },
+                {
+                    "xmin": 2112,
+                    "ymin": 1258,
+                    "xmax": 2206,
+                    "ymax": 1331
+                },
+                {
+                    "xmin": 1966,
+                    "ymin": 1210,
+                    "xmax": 2090,
+                    "ymax": 1401
+                },
+                {
+                    "xmin": 306,
+                    "ymin": 962,
+                    "xmax": 884,
+                    "ymax": 1529
+                },
+                {
+                    "xmin": 1935,
+                    "ymin": 518,
+                    "xmax": 2534,
+                    "ymax": 1109
+                },
+                {
+                    "xmin": 551,
+                    "ymin": 214,
+                    "xmax": 1038,
+                    "ymax": 646
+                }
+            ]
+        },
+        {
+            "file_name": "IMG_20201127_002055.jpg",
+            "num_colors": 17343,
+            "num_detections": 21,
+            "detected_objects": [
+                {
+                    "xmin": 556,
+                    "ymin": 3265,
+                    "xmax": 1384,
+                    "ymax": 3794
+                },
+                {
+                    "xmin": 1490,
+                    "ymin": 2901,
+                    "xmax": 1764,
+                    "ymax": 3145
+                },
+                {
+                    "xmin": 2274,
+                    "ymin": 2887,
+                    "xmax": 2588,
+                    "ymax": 3275
+                },
+                {
+                    "xmin": 443,
+                    "ymin": 2848,
+                    "xmax": 872,
+                    "ymax": 3159
+                },
+                {
+                    "xmin": 1880,
+                    "ymin": 2755,
+                    "xmax": 2166,
+                    "ymax": 2980
+                },
+                {
+                    "xmin": 63,
+                    "ymin": 2560,
+                    "xmax": 242,
+                    "ymax": 2782
+                },
+                {
+                    "xmin": 457,
+                    "ymin": 2510,
+                    "xmax": 556,
+                    "ymax": 2768
+                },
+                {
+                    "xmin": 2373,
+                    "ymin": 2443,
+                    "xmax": 2714,
+                    "ymax": 2764
+                },
+                {
+                    "xmin": 1116,
+                    "ymin": 2295,
+                    "xmax": 1697,
+                    "ymax": 2693
+                },
+                {
+                    "xmin": 647,
+                    "ymin": 2274,
+                    "xmax": 694,
+                    "ymax": 2331
+                },
+                {
+                    "xmin": 1925,
+                    "ymin": 1990,
+                    "xmax": 2150,
+                    "ymax": 2256
+                },
+                {
+                    "xmin": 2645,
+                    "ymin": 1934,
+                    "xmax": 2990,
+                    "ymax": 2356
+                },
+                {
+                    "xmin": 123,
+                    "ymin": 1725,
+                    "xmax": 450,
+                    "ymax": 2072
+                },
+                {
+                    "xmin": 1444,
+                    "ymin": 1527,
+                    "xmax": 1787,
+                    "ymax": 1855
+                },
+                {
+                    "xmin": 554,
+                    "ymin": 1439,
+                    "xmax": 896,
+                    "ymax": 1949
+                },
+                {
+                    "xmin": 2329,
+                    "ymin": 1372,
+                    "xmax": 2939,
+                    "ymax": 1847
+                },
+                {
+                    "xmin": 968,
+                    "ymin": 1034,
+                    "xmax": 1273,
+                    "ymax": 1246
+                },
+                {
+                    "xmin": 1635,
+                    "ymin": 1023,
+                    "xmax": 1978,
+                    "ymax": 1336
+                },
+                {
+                    "xmin": 470,
+                    "ymin": 565,
+                    "xmax": 971,
+                    "ymax": 929
+                },
+                {
+                    "xmin": 2037,
+                    "ymin": 564,
+                    "xmax": 2836,
+                    "ymax": 1332
+                },
+                {
+                    "xmin": 2478,
+                    "ymin": 0,
+                    "xmax": 3120,
+                    "ymax": 407
+                }
+            ]
+        },
+        {
+            "file_name": "IMG_20201127_234550.jpg",
+            "num_colors": 6828,
+            "num_detections": 22,
+            "detected_objects": [
+                {
+                    "xmin": 1439,
+                    "ymin": 3881,
+                    "xmax": 3120,
+                    "ymax": 4160
+                },
+                {
+                    "xmin": 50,
+                    "ymin": 2547,
+                    "xmax": 163,
+                    "ymax": 2684
+                },
+                {
+                    "xmin": 335,
+                    "ymin": 2514,
+                    "xmax": 443,
+                    "ymax": 2645
+                },
+                {
+                    "xmin": 626,
+                    "ymin": 2493,
+                    "xmax": 725,
+                    "ymax": 2609
+                },
+                {
+                    "xmin": 899,
+                    "ymin": 2462,
+                    "xmax": 1007,
+                    "ymax": 2574
+                },
+                {
+                    "xmin": 32,
+                    "ymin": 2279,
+                    "xmax": 156,
+                    "ymax": 2405
+                },
+                {
+                    "xmin": 314,
+                    "ymin": 2251,
+                    "xmax": 432,
+                    "ymax": 2369
+                },
+                {
+                    "xmin": 619,
+                    "ymin": 2215,
+                    "xmax": 722,
+                    "ymax": 2328
+                },
+                {
+                    "xmin": 886,
+                    "ymin": 2203,
+                    "xmax": 980,
+                    "ymax": 2296
+                },
+                {
+                    "xmin": 84,
+                    "ymin": 2151,
+                    "xmax": 1165,
+                    "ymax": 2866
+                },
+                {
+                    "xmin": 2087,
+                    "ymin": 1681,
+                    "xmax": 3120,
+                    "ymax": 2658
+                },
+                {
+                    "xmin": 1645,
+                    "ymin": 1595,
+                    "xmax": 1762,
+                    "ymax": 1673
+                },
+                {
+                    "xmin": 1425,
+                    "ymin": 1512,
+                    "xmax": 1506,
+                    "ymax": 1578
+                },
+                {
+                    "xmin": 1751,
+                    "ymin": 1374,
+                    "xmax": 1845,
+                    "ymax": 1438
+                },
+                {
+                    "xmin": 1518,
+                    "ymin": 1284,
+                    "xmax": 1602,
+                    "ymax": 1349
+                },
+                {
+                    "xmin": 1838,
+                    "ymin": 1145,
+                    "xmax": 1937,
+                    "ymax": 1209
+                },
+                {
+                    "xmin": 1600,
+                    "ymin": 1060,
+                    "xmax": 1694,
+                    "ymax": 1125
+                },
+                {
+                    "xmin": 1311,
+                    "ymin": 1012,
+                    "xmax": 2131,
+                    "ymax": 1931
+                },
+                {
+                    "xmin": 1920,
+                    "ymin": 924,
+                    "xmax": 2027,
+                    "ymax": 990
+                },
+                {
+                    "xmin": 1688,
+                    "ymin": 844,
+                    "xmax": 1785,
+                    "ymax": 908
+                },
+                {
+                    "xmin": 2444,
+                    "ymin": 479,
+                    "xmax": 3120,
+                    "ymax": 1284
+                },
+                {
+                    "xmin": 843,
+                    "ymin": 214,
+                    "xmax": 1580,
+                    "ymax": 1017
+                }
+            ]
+        },
+        {
+            "file_name": "IMG_20201127_233804.jpg",
+            "num_colors": 17269,
+            "num_detections": 7,
+            "detected_objects": [
+                {
+                    "xmin": 781,
+                    "ymin": 2944,
+                    "xmax": 859,
+                    "ymax": 3425
+                },
+                {
+                    "xmin": 2055,
+                    "ymin": 1990,
+                    "xmax": 2541,
+                    "ymax": 2492
+                },
+                {
+                    "xmin": 553,
+                    "ymin": 1039,
+                    "xmax": 1172,
+                    "ymax": 1791
+                },
+                {
+                    "xmin": 881,
+                    "ymin": 610,
+                    "xmax": 939,
+                    "ymax": 673
+                },
+                {
+                    "xmin": 1001,
+                    "ymin": 589,
+                    "xmax": 1190,
+                    "ymax": 764
+                },
+                {
+                    "xmin": 1738,
+                    "ymin": 519,
+                    "xmax": 2147,
+                    "ymax": 999
+                },
+                {
+                    "xmin": 997,
+                    "ymin": 138,
+                    "xmax": 1390,
+                    "ymax": 496
+                }
+            ]
+        },
+        {
+            "file_name": "IMG_20201127_234945.jpg",
+            "num_colors": 4923,
+            "num_detections": 4,
+            "detected_objects": [
+                {
+                    "xmin": 1092,
+                    "ymin": 2820,
+                    "xmax": 1714,
+                    "ymax": 3288
+                },
+                {
+                    "xmin": 2053,
+                    "ymin": 1316,
+                    "xmax": 2892,
+                    "ymax": 2046
+                },
+                {
+                    "xmin": 744,
+                    "ymin": 844,
+                    "xmax": 1326,
+                    "ymax": 1486
+                },
+                {
+                    "xmin": 3036,
+                    "ymin": 0,
+                    "xmax": 3120,
+                    "ymax": 32
+                }
+            ]
+        },
+        {
+            "file_name": "0_neOX_original_3460_1609895884436.jpg",
+            "num_colors": 955,
+            "num_detections": 1,
+            "detected_objects": [
+                {
+                    "xmin": 840,
+                    "ymin": 596,
+                    "xmax": 1176,
+                    "ymax": 2038
+                }
+            ]
+        },
+        {
+            "file_name": "0_4UMA_original_60479_1609884606260.jpg",
+            "num_colors": 979,
+            "num_detections": 1,
+            "detected_objects": [
+                {
+                    "xmin": 1203,
+                    "ymin": 917,
+                    "xmax": 1447,
+                    "ymax": 2376
+                }
+            ]
+        },
+        {
+            "file_name": "0_rGIB_original_15254_1609945086846.jpg",
+            "num_colors": 10789,
             "num_detections": 0,
             "detected_objects": []
         },
         {
-            "file_name": 0,
-            "num_colors": 0,
-            "num_detections": 0,
-            "detected_objects": []
+            "file_name": "IMG_20201127_234242.jpg",
+            "num_colors": 4873,
+            "num_detections": 4,
+            "detected_objects": [
+                {
+                    "xmin": 862,
+                    "ymin": 3090,
+                    "xmax": 1556,
+                    "ymax": 3866
+                },
+                {
+                    "xmin": 1629,
+                    "ymin": 1596,
+                    "xmax": 2093,
+                    "ymax": 2207
+                },
+                {
+                    "xmin": 2700,
+                    "ymin": 1213,
+                    "xmax": 3120,
+                    "ymax": 1473
+                },
+                {
+                    "xmin": 912,
+                    "ymin": 948,
+                    "xmax": 1226,
+                    "ymax": 1320
+                }
+            ]
         },
         {
-            "file_name": 0,
-            "num_colors": 0,
-            "num_detections": 0,
-            "detected_objects": []
-        },
-        {
-            "file_name": 0,
-            "num_colors": 0,
-            "num_detections": 0,
-            "detected_objects": []
-        },
-        {
-            "file_name": 0,
-            "num_colors": 0,
-            "num_detections": 0,
-            "detected_objects": []
+            "file_name": "IMG_20201127_233719.jpg",
+            "num_colors": 12607,
+            "num_detections": 18,
+            "detected_objects": [
+                {
+                    "xmin": 288,
+                    "ymin": 4043,
+                    "xmax": 391,
+                    "ymax": 4112
+                },
+                {
+                    "xmin": 0,
+                    "ymin": 4016,
+                    "xmax": 213,
+                    "ymax": 4160
+                },
+                {
+                    "xmin": 630,
+                    "ymin": 3536,
+                    "xmax": 1213,
+                    "ymax": 3850
+                },
+                {
+                    "xmin": 699,
+                    "ymin": 2740,
+                    "xmax": 1102,
+                    "ymax": 3153
+                },
+                {
+                    "xmin": 2536,
+                    "ymin": 2710,
+                    "xmax": 2603,
+                    "ymax": 2819
+                },
+                {
+                    "xmin": 1708,
+                    "ymin": 2677,
+                    "xmax": 1758,
+                    "ymax": 2731
+                },
+                {
+                    "xmin": 2612,
+                    "ymin": 2581,
+                    "xmax": 2664,
+                    "ymax": 2675
+                },
+                {
+                    "xmin": 1411,
+                    "ymin": 2501,
+                    "xmax": 1635,
+                    "ymax": 2860
+                },
+                {
+                    "xmin": 155,
+                    "ymin": 2485,
+                    "xmax": 344,
+                    "ymax": 2699
+                },
+                {
+                    "xmin": 2177,
+                    "ymin": 2468,
+                    "xmax": 2561,
+                    "ymax": 3142
+                },
+                {
+                    "xmin": 0,
+                    "ymin": 1399,
+                    "xmax": 354,
+                    "ymax": 1910
+                },
+                {
+                    "xmin": 2043,
+                    "ymin": 1030,
+                    "xmax": 2572,
+                    "ymax": 1595
+                },
+                {
+                    "xmin": 1355,
+                    "ymin": 745,
+                    "xmax": 1783,
+                    "ymax": 1150
+                },
+                {
+                    "xmin": 605,
+                    "ymin": 574,
+                    "xmax": 1018,
+                    "ymax": 1299
+                },
+                {
+                    "xmin": 2302,
+                    "ymin": 257,
+                    "xmax": 3120,
+                    "ymax": 1109
+                },
+                {
+                    "xmin": 1024,
+                    "ymin": 16,
+                    "xmax": 1349,
+                    "ymax": 414
+                },
+                {
+                    "xmin": 2914,
+                    "ymin": 0,
+                    "xmax": 3090,
+                    "ymax": 55
+                },
+                {
+                    "xmin": 61,
+                    "ymin": 0,
+                    "xmax": 476,
+                    "ymax": 321
+                }
+            ]
         }
     ]
 }
